@@ -25,7 +25,7 @@ I also provide consulting services - feel free to [contact me via email](mailto:
 
 Previously, I was a doctoral researcher at the University of Applied Sciences (SUPSI) in Lugano. Before, I worked as a researcher and data scientist at [SCCH](https://www.scch.at/) in Austria. I hold a PhD in Computer Science from University of Bern, a MSc in Statistics and Data Science from [Johannes Kepler University](https://www.jku.at/institut-fuer-angewandte-statistik/) in Linz, and a Bc in Mathematics from Palacký University in Olomouc, Czechia. I come from Liptovský Mikuláš, Slovakia. Outside of work, I enjoy traveling, hiking, skiing, skitouring, and reading.
 
-Interested in the longitudinal wearable dataset I'll be releasing soon? [Drop me an email](mailto:radoslava.svihrova@gmail.com) and I'll add you to the waiting list.
+Our [Everyday Life and Wellbeing dataset](https://zenodo.org/records/25528360) is now openly available on Zenodo. It combines wearable recordings with daily diary entries about sleep, mood and stress from 24 adults in Switzerland.
 
 {% comment %}
 In the section [blog](../blog) I am documenting my learning notes and anything I find interesting. 

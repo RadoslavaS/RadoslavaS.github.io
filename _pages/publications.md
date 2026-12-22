@@ -6,6 +6,10 @@ description:
 nav: true
 ---
 
+### Datasets ###
+
+**Švihrová, R.**, Dei Rossi, A., Faraci, F., Marzorati, D. <br>*[Everyday Life and Wellbeing: Longitudinal wearable and diary data from Switzerland](https://doi.org/10.5281/zenodo.25528360)*<br> 2026, Zenodo
+
 ### Theses ###
 
 *[Adaptive Interventions and Causal Inference in Digital Health](https://boristheses.unibe.ch/6999/)*<br> 2025, Dissertation Thesis, University of Bern, Bern, Switzerland 
